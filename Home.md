@@ -1,3 +1,3 @@
 Welcome to the MCTuning wiki!
 
-To submit jobs in cori, please check details of the configuration files at here.
+Here, I will just add random useful detailed technical things for reference. To run parallelized tuning jobs are explained at [[submit slurm jobs|Submit Slurm jobs]].
