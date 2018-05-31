@@ -43,4 +43,6 @@ It's *parameters.json* in the Job configuration file.
     ]
 }
 ```
-**DOE** can be "one-to-one" or "factorial".
+A brief explanation:
+*   *DOE* can be "one-to-one" or "factorial".
+*   *values* can be a value, which means number of values to generate, or a list of values, which will be used in job production.
