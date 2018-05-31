@@ -3,19 +3,19 @@ It needs two configuration files, one is to configure each jobs and the other on
 ```json
 {
     "pythia_process": "ATLAS_2017_I1519428_BiasedProduction.cmnd",
-    "nRuns": 5,
+    "detector_cfg": "atlas_detector_cfg.yoda",
     "nEventsPerRun": "1M",
     "nEventsPerJob": "10k",
     "seed": 3,
     "rivet_analysis": "ATLAS_2017_I1519428",
-    "pythia_parameters": "parameters.json"
+    "parameters": "parameters.json"
 }
 ```
 # Parameter configuration
 It's *parameters.json* in the Job configuration file.
 ```json
 {
-    "DOE": "one-to-one",
+    "DOE": "one-to-one", # or "factorial"
     "variables": [
     {
         "id_": 0,
@@ -26,7 +26,20 @@ It's *parameters.json* in the Job configuration file.
         "nominal": 0.13,
         "max_": 0.15,
         "values": [0.122]
-    }
+    },
+	{
+		"id_": 1,
+		"type_": "atlas",
+		"name": "/Jet/Resolution",
+		"nickname": "jr",
+		"description": "jet resolution in pT bin of [200, 1000] GeV",
+		"min_": 0.04,
+		"nominal": 0.05,
+		"max_": 0.07,
+		"values": 5,
+		"eta": 0.0,
+		"phi": 500
+	}
     ]
 }
 ```
