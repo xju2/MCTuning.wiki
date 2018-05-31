@@ -1,5 +1,6 @@
-It needs two configuration files, one is to configure each jobs and the other one is to prepare the input files for each tuning job. 
+The command to for job submission is: `sumit.py -s job.json`. It needs two configuration files, one is to configure each jobs ( *job.json* ), and the other one is to prepare the input files for each tuning job ( *parameters.json* ). 
 # Job configuration
+The content of *job.json*.
 ```json
 {
     "pythia_process": "ATLAS_2017_I1519428_BiasedProduction.cmnd",
@@ -12,7 +13,7 @@ It needs two configuration files, one is to configure each jobs and the other on
 }
 ```
 # Parameter configuration
-It's *parameters.json* in the Job configuration file.
+It's the *parameters.json* in the Job configuration file.
 ```json
 {
     "DOE": "factorial",
