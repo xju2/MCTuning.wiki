@@ -15,18 +15,18 @@ It needs two configuration files, one is to configure each jobs and the other on
 It's *parameters.json* in the Job configuration file.
 ```json
 {
-    "DOE": "one-to-one", # or "factorial"
-    "variables": [
-    {
-        "id_": 0,
-        "name": "SigmaProcess:alphaSvalue",
-        "nickname": "SPalphaS",
-        "description": "The alpha_s value at scale M_Z",
-        "min_": 0.12,
-        "nominal": 0.13,
-        "max_": 0.15,
-        "values": [0.122]
-    },
+	"DOE": "factorial",
+	"variables": [
+	{
+		"id_": 0,
+		"name": "SigmaProcess:alphaSvalue",
+		"nickname": "SPalphaS",
+		"description": "The alpha_s value at scale M_Z",
+		"min_": 0.12,
+		"nominal": 0.13,
+		"max_": 0.15,
+		"values": 5
+	},
 	{
 		"id_": 1,
 		"type_": "atlas",
@@ -40,6 +40,6 @@ It's *parameters.json* in the Job configuration file.
 		"eta": 0.0,
 		"phi": 500
 	}
-    ]
+	]
 }
 ```
