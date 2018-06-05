@@ -39,7 +39,7 @@ It's the *parameters.json* in the Job configuration file.
         "max_": 0.07,
         "values": 5,
         "eta": 0.0,
-        "phi": 500
+        "pT": 500
     }
     ]
 }
